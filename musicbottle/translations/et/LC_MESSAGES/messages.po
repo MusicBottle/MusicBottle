@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: MusicBottle VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2013-05-06 22:43+0200\n"
-"PO-Revision-Date: 2025-11-14 09:51+0000\n"
+"PO-Revision-Date: 2025-12-17 12:00+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/musicbottle/"
 "master/et/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.15.1-dev\n"
 "Generated-By: Babel 0.9.6\n"
 
 #: musicbottle/templates/artist.html:5
@@ -37,78 +37,78 @@ msgstr "Diskograafia"
 
 #: musicbottle/templates/artist.html:23
 msgid "to do: figure out what subpages we want"
-msgstr ""
+msgstr "tegemiseks: välja mõelda, mis alamlehed siin võiks olla"
 
 #: musicbottle/templates/artist.html:24
 #, python-format
 msgid "%(artist_name)s on MusicBrainz"
-msgstr ""
+msgstr "%(artist_name)s MusicBrainzis"
 
 #: musicbottle/templates/debug.html:2 musicbottle/templates/release.html:37
 msgid "Debug information"
-msgstr ""
+msgstr "Silumisteave"
 
 #: musicbottle/templates/debug.html:3
 msgid "Dump as JSON data"
-msgstr ""
+msgstr "Salvesta JSON-vormingus"
 
 #: musicbottle/templates/discography.html:4
 #, python-format
 msgid "MusicBottle: Discography for %(artist_name)s"
-msgstr ""
+msgstr "MusicBottle: Esitaja diskograafia - %(artist_name)s"
 
 #: musicbottle/templates/footer.html:2
 msgid "©2012 FresoBrainz"
-msgstr ""
+msgstr "©2012 FresoBrainz"
 
 #: musicbottle/templates/header.html:2
 msgid "MusicBottle"
-msgstr ""
+msgstr "MusicBottle"
 
 #: musicbottle/templates/index.html:4
 msgid "Welcome to MusicBottle"
-msgstr ""
+msgstr "Tere tulemast, see on MusicBottle"
 
 #: musicbottle/templates/index.html:8
 msgid "Hello from The Bottle!"
-msgstr ""
+msgstr "Tervitused Pudelist!"
 
 #: musicbottle/templates/index.html:9
 msgid "For testing purposes, here are a few artists:"
-msgstr ""
+msgstr "Testimise mõttes on siin mõned esitajad:"
 
 #: musicbottle/templates/release.html:9
 #, python-format
 msgid "MusicBrainz Release: %(title)s!"
-msgstr ""
+msgstr "Teave MusicBrainzis: %(title)s!"
 
 #: musicbottle/templates/release.html:22
 msgid "A Basic Bottled Release"
-msgstr ""
+msgstr "Üks lihtne versioon pudelis"
 
 #: musicbottle/templates/release.html:24
 #, python-format
 msgid "%(title)s —%(disambiguation)s"
-msgstr ""
+msgstr "%(title)s - %(disambiguation)s"
 
 #: musicbottle/templates/release.html:32
 #, python-format
 msgid "%(title)s Cover"
-msgstr ""
+msgstr "Kaanepilt: %(title)s"
 
 #: musicbottle/templates/release.html:34
 #, python-format
 msgid "Coming soon: lots of crap about %(title)s!"
-msgstr ""
+msgstr "Üsna varsti: rohkelt teavet albumi kohta - %(title)s!"
 
 #: musicbottle/templates/release.html:38
 msgid "Dump as definition list"
-msgstr ""
+msgstr "Salvesta määratluste loendina"
 
 #: musicbottle/templates/release.html:45
 msgid "Raw dump of release.data"
-msgstr ""
+msgstr "Töötlemata andmed: release.data"
 
 #: musicbottle/templates/release.html:49
 msgid "©2012"
-msgstr ""
+msgstr "©2012"
